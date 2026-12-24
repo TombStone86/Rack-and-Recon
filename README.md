@@ -6,6 +6,8 @@ Background: 10 years Army, 10 years NOC/telecommunications, now transitioning in
 
 ## Write-ups
 
+- **[Lab Infrastructure Overview](lab-infrastructure.md)** — The rack build, hardware, network architecture, and VM inventory everything else runs on. Start here.
+
 - **[WireGuard Remote Access](wireguard-remote-access.md)** — Secure remote access into the lab over WireGuard/OPNsense, including a four-layer firewall misconfiguration that had to be diagnosed one layer at a time, plus Dynamic DNS and on-demand VPN activation.
 
 - **[Active Directory / Group Policy — Password Policy](ad-gpo-password-policy.md)** — Building and verifying a domain-wide password policy GPO, including the OU-vs-domain-root linking gotcha for Account Policies, a Kerberos time-skew issue, and local-vs-domain admin privilege confusion along the way.

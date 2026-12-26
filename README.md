@@ -14,6 +14,8 @@ Background: 10 years Army, 10 years NOC/telecommunications, now transitioning in
 
 - **[OSPF Build, Break, and Fix](ospf-lab/README.md)** — A three-router single-area OSPF lab in Cisco Packet Tracer: built from scratch, then deliberately broken four different ways (hello mismatch, area mismatch, passive interface, subnet mismatch) to practice systematic adjacency troubleshooting. Includes a reusable adjacency checklist and troubleshooting method.
 
+- - **[Rack Dashboard Alerting](rack-dashboard-alerting.md)** — Turning a passive status dashboard into an active alerting system: pulsing critical-state animation, phone push notifications, and hardware-spec-based threshold tuning.
+
 ## Tools & Technologies
 
 Proxmox VE, OPNsense, WireGuard, Active Directory / Group Policy, Wazuh (SIEM), Cisco IOS / Packet Tracer, Kali Linux, Windows Server
